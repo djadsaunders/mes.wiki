@@ -6,16 +6,16 @@ MES (Manufacturing Execution Systems) sit just above the machines and low level 
 
 # Project Files
 
-/dc-service                    // data capture service to process signals
-/rt-service                    // real-time service to push signals to a real-time datastore
-/query-service                 // query service encapsulating queries to run against the real-time datastore
-/query-service-nodejs          // version of the query service written in NodeJS (rather than Java)
-/mes-test-data                 // utility application to run test/demo data
-/ui-angular                    // sample UI written in Angular 2
-/ui-vue                        // sample UI written in vueJS
-/scripts                       // utility shell scripts
-docker-compose*.yml            // docker compose scripts
-run*                           // scripts to run test/demo scenarios
+    /dc-service                    // data capture service to process signals
+    /rt-service                    // real-time service to push signals to a real-time datastore
+    /query-service                 // query service encapsulating queries to run against the real-time datastore
+    /query-service-nodejs          // version of the query service written in NodeJS (rather than Java)
+    /mes-test-data                 // utility application to run test/demo data
+    /ui-angular                    // sample UI written in Angular 2
+    /ui-vue                        // sample UI written in vueJS
+    /scripts                       // utility shell scripts
+    docker-compose*.yml            // docker compose scripts
+    run*                           // scripts to run test/demo scenarios
 
 # Modules
 

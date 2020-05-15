@@ -1,5 +1,7 @@
 # MES Quick Start
 
+> These instructions assume you are running in Linux. The shell scripts, in particular, will not work on other operating systems but could be easily modified.
+
 ### 1. Build the source (optional)
 
 > You will need a local installation of Java 8 JDK for this step

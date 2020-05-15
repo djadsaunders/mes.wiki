@@ -55,4 +55,4 @@ This is a simple UI for the MES system written in Angular 2
 
 Another UI, written in VueJS for comparison
 
-Quick Start
+[Quick Start](/Quick-Start)

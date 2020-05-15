@@ -44,6 +44,6 @@ If the log level is set to DEBUG, you will see HTTP POST messages periodically w
 
 ### 5. Open the UI
 
-In a command shell, go to the ui-angular directory and enter `ng serve'
+As the source code does not contain any NodeJS modules, you will need to create them. In a command shell, go to the ui-angular directory and enter `npm install' (you may need to run this as root, e.g. `sudo npm install`)
 
-Browse to localhost:4200 to view the UI
+When this is complete, run `ng serve` and then browse to localhost:4200 to view the UI

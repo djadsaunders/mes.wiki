@@ -1,14 +1,20 @@
 # MES Quick Start
 
-> These instructions assume you are running in Linux. The shell scripts, in particular, will not work on other operating systems but could be easily modified.
+### Before you start
 
-> You will need a local installation of Docker
+You will need the following environment
+
+* Linux O/S. The shell scripts in particular are written for Linux. Other than that, the system should work on other operating systems but it hasn't been tested.
+* A local installation of Docker
+* Java JDK 8. This is required to build the source (if you choose to do so) and to run the simulation app.
+* A local installation of Angular 2 (I am using v7.3.6)
+* A local installation of NodeJS (I am using 11.15.0)
+
+TODO: create Docker images for test and UI applications to remove the need for Java, Angular and NodeJS installations.
 
 ### 1. Build the source (optional)
 
 In a command shell, go to the MES directory and run `build-all.sh`
-
-> You will need a local installation of Java 8 JDK for this step
 
 ### 2. Create the Docker images
 
@@ -26,12 +32,8 @@ This will start all the required containers.
 
 In a command shell, go to mes-test-data and enter `run-sim`
 
-> You will need a local installation of Java 8 JDK for this step (TODO: package the test app in Docker to avoid the need for JDK)
-
 ### 5. Open the UI
 
 In a command shell, go to the ui-angular directory and enter `ng serve'
 
 Browse to localhost:4200 to view the UI
-
-> You will need a local installation of Angular/NodeJS?? for this step (TODO: package the UI in Docker to avoid the need for this installation)

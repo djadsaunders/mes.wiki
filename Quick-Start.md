@@ -32,9 +32,9 @@ Running `docker ps` should show containers for `dc-service, rt-service, query-se
 
 You can view the API documentation for some services as follows:
 
-> Data Capture Service: http://localhost:8080/swagger-ui.html
-Real-Time Service: http://localhost:8082/swagger-ui.html
-Query Service: http://localhost:8081/swagger-ui.html
+    Data Capture Service: http://localhost:8080/swagger-ui.html
+    Real-Time Service: http://localhost:8082/swagger-ui.html
+    Query Service: http://localhost:8081/swagger-ui.html
 
 ### 4. Start the test simulation
 

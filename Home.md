@@ -4,7 +4,7 @@ This project uses the MES domain to experiment with various technologies, includ
 
 MES (Manufacturing Execution Systems) sit just above the machines and low level systems in manufacturing environments. They collect data from machines and use it to improve performance, reduce waste etc. They may also control the machinery directly.
 
-# Project Files
+# Project Structure
 
     /dc-service                    // data capture service to process signals
     /rt-service                    // real-time service to push signals to a real-time datastore

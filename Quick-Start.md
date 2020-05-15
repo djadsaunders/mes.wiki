@@ -40,6 +40,8 @@ You can view the API documentation for some services as follows:
 
 In a command shell, go to mes-test-data and enter `run-sim`
 
+If the log level is set to DEBUG, you will see HTTP POST messages periodically with return codes of 200 (if things are working as they should)
+
 ### 5. Open the UI
 
 In a command shell, go to the ui-angular directory and enter `ng serve'

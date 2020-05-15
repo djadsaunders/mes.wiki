@@ -19,7 +19,7 @@ MES (Manufacturing Execution Systems) sit just above the machines and low level 
 
 # Modules
 
-The aim is to consider each module as a microservice which could (with some changes) be parallelized to scale up. Mostly these services can be run in Docker containers (see below)
+The aim is to consider each module as a microservice which could (with some changes) be parallelised to scale up. Mostly these services can be run in Docker containers.
 
 ## dc-service
 

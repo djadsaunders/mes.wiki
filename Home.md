@@ -25,7 +25,7 @@ The aim is to consider each module as a microservice which could (with some chan
 
 Data collection service which receives signals from machines (e.g. state changes) and posts them to an event stream.
 
-This is implemented as a `SpringBoot` application. `Kafka` is used as the event stream.
+This is implemented as a SpringBoot application. Kafka is used as the event stream.
 
 ## rt-service
 

@@ -55,4 +55,4 @@ This is a simple UI for the MES system written in Angular 2
 
 ## ui-vue
 
-Another UI, written in VueJS for comparison
+Another UI, written in VueJS for comparison (note: this is not finished/tested at this stage)

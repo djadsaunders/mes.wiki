@@ -1,9 +1,5 @@
 # MES Quick Start
 
-> You will need a local installation of Java 8 JDK if you want to build the source code or to run the test data at step 3 (TODO: package the test app in Docker then you will not need the JDK for this step).
-
-You will need Angular/NodeJS 
-
 ### 1. Build the source (optional)
 
 > You will need a local installation of Java 8 JDK for this step

@@ -30,6 +30,12 @@ This will start all the required containers.
 
 Running `docker ps` should show containers for `dc-service, rt-service, query-service, kafka, zookeeper, mariadb`
 
+You can view the API documentation for some services as follows:
+
+> Data Capture Service: http://localhost:8080/swagger-ui.html
+Real-Time Service: http://localhost:8082/swagger-ui.html
+Query Service: http://localhost:8081/swagger-ui.html
+
 ### 4. Start the test simulation
 
 In a command shell, go to mes-test-data and enter `run-sim`

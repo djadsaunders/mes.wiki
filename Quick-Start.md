@@ -20,13 +20,15 @@ In a command shell, go to the MES directory and run `build-all.sh`
 
 In a command shell, go to the MES directory and run `docker-compose build`
 
-Running `docker images` should the images created for the services.
+Running `docker images` will list the new images created.
 
 ### 3. Start Docker images
 
 In a command shell, go to the MES directory and run `docker-compose up`
 
 This will start all the required containers.
+
+Running `docker ps` should show containers for `dc-service, rt-service, query-service, kafka, zookeeper, mariadb`
 
 ### 4. Start the test simulation
 

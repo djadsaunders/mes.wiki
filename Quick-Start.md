@@ -8,7 +8,6 @@ You will need the following environment
 * A local installation of Docker
 * Java JDK 8. This is required to build the source (if you choose to do so) and to run the simulation app.
 * A local installation of Angular 2 (I am using v7.3.6)
-* A local installation of NodeJS (I am using 11.15.0)
 
 TODO: create Docker images for test and UI applications to remove the need for Java, Angular and NodeJS installations.
 

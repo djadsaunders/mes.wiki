@@ -12,9 +12,9 @@ You will need the following environment
 
 TODO: create Docker images for test and UI applications to remove the need for Java, Angular and NodeJS installations.
 
-### 1. Build the source (optional)
+### 1. Build the Java source (optional)
 
-In a command shell, go to the MES directory and run `build-all.sh`
+The source already comes with pre-built JARs but if you want to rebuild, in a command shell, go to the MES directory and run `build-all.sh`
 
 ### 2. Create the Docker images
 

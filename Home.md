@@ -45,7 +45,7 @@ This is a simple Java app which populates test or demo data according to pre-def
 
 ## query-service-nodejs
 
-This is a version of the query service SpringBoot application written in NodeJS as a cross-reference. The query service really just encapsulates queries, executes them against the database and exposes the results over HTTP for clients. The NodeJS is a lighter implementation that SpringBoot so may be more suitable for this job.
+This is a version of the query service SpringBoot application written in NodeJS as a cross-reference. The query service really just encapsulates queries, executes them against the database and exposes the results over HTTP for clients. NodeJS is a lighter implementation than SpringBoot so may be more suitable for this job.
 
 ## ui-angular
 

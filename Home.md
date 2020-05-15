@@ -4,8 +4,6 @@ This project uses the MES domain to experiment with various technologies, includ
 
 MES (Manufacturing Execution Systems) sit just above the machines and low level systems in manufacturing environments. They collect data from machines and use it to improve performance, reduce waste etc. They may also control the machinery directly.
 
-***
-
 [Quick Start](/djadsaunders/mes/wiki/Quick-Start)
 
 # Project Structure

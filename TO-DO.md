@@ -1,7 +1,6 @@
 ### Fixes etc.
 
-* Tidy docker-compose.yml (use of entrypoint + command)
-* Run mes-test-data and the UI applications in Docker containers to avoid the requirement for Java/NodeJS/Angular
+* Run UI applications in Docker containers to avoid the requirement for NodeJS/Angular
 
 ### New Features and Ideas
 

@@ -6,10 +6,10 @@ You will need the following environment
 
 * Linux O/S. The shell scripts in particular are written for Linux. Other than that, the system should work on other operating systems but it hasn't been tested.
 * A local installation of Docker
-* Java JDK 8. This is required to build the source (if you choose to do so) and to run the simulation app.
+* Java JDK 8 if you want to build the Java source
 * A local installation of Angular 2 (I am using v7.3.6)
 
-TODO: create Docker images for test and UI applications to remove the need for Java, Angular and NodeJS installations.
+TODO: create Docker images for UI applications to remove the need for Angular and NodeJS installations.
 
 ### 1. Build the Java source (optional)
 
@@ -37,7 +37,13 @@ You can view the API documentation for some services as follows:
 
 ### 4. Start the test simulation
 
-In a command shell, go to mes-test-data and enter `run-sim`
+Go to the mes-test-data directory and run `make-docker.sh`. This will create the Docker image and is only required once.
+
+Then run one of the following scripts:
+
+* run-sim.sh           Run a full simulation
+* run-master-data.sh   Just run in the master data
+* run-sim-noop.sh      Run the simulation but without calling the real service (just logs to the console)
 
 If the log level is set to DEBUG, you will see HTTP POST messages periodically with return codes of 200 (if things are working as they should)
 

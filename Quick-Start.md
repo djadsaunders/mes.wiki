@@ -45,6 +45,8 @@ Then run one of the following scripts:
 * run-master-data.sh   Just run in the master data
 * run-sim-noop.sh      Run the simulation but without calling the real service (just logs to the console)
 
+Unless you are running the NOOP script, you will need to edit and change the reference to 'localhost' to be the local IP of your computer.
+
 If the log level is set to DEBUG, you will see HTTP POST messages periodically with return codes of 200 (if things are working as they should)
 
 ### 5. Open the UI

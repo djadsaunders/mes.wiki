@@ -37,9 +37,9 @@ Go to the `mes-test-data` directory and run `make-docker.sh`. This will create t
 
 Then run one of the following scripts:
 
-* run-sim.sh           Run a full simulation
-* run-master-data.sh   Just run in the master data
-* run-sim-noop.sh      Run the simulation but without calling the real service (just logs to the console)
+* run-sim.sh: run a full simulation
+* run-master-data.sh: just run in the master data
+* run-sim-noop.sh: run the simulation but without calling the real service (just logs to the console)
 
 Unless you are running the NOOP script, you will need to edit and change the reference to 'localhost' to be the local IP of your computer.
 

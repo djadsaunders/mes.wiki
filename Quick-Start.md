@@ -4,12 +4,8 @@
 
 You will need the following environment
 
-* Linux O/S. The shell scripts in particular are written for Linux. Other than that, the system should work on other operating systems but it hasn't been tested.
-* A local installation of Docker
+* Linux O/S with an installation of Docker
 * Java JDK 8 if you want to build the Java source
-* A local installation of Angular 2 (I am using v7.3.6)
-
-TODO: create Docker images for UI applications to remove the need for Angular and NodeJS installations.
 
 ### 1. Build the Java source (optional)
 

@@ -37,7 +37,7 @@ You can view the API documentation for some services as follows:
 
 ### 4. Start the test simulation
 
-Go to the mes-test-data directory and run `make-docker.sh`. This will create the Docker image and is only required once.
+Go to the `mes-test-data` directory and run `make-docker.sh`. This will create the Docker image and is only required once.
 
 Then run one of the following scripts:
 
@@ -51,6 +51,8 @@ If the log level is set to DEBUG, you will see HTTP POST messages periodically w
 
 ### 5. Open the UI
 
-As the source code does not contain any NodeJS modules, you will need to create them. In a command shell, go to the ui-angular directory and enter `npm install` (you may need to run this as root, e.g. `sudo npm install`)
+Go to the `ui-angular` directory and run `make-docker.sh`. This will create the Docker image and is only required once.
 
-When this is complete, run `ng serve` and then browse to localhost:4200 to view the UI
+Run the script `run-docker.sh` to start the UI container.
+
+Browse to `localhost:8000/index.html` to view the UI.
